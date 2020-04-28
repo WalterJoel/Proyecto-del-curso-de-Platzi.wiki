@@ -1,0 +1,1 @@
+Este proyecto es el que se desarrolla en el curso REACT.JS de Platzi, el cual modifique a mi gusto para crear una website con mis datos y algunos particularidades.
